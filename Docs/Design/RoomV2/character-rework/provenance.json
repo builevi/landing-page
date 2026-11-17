@@ -1,0 +1,25 @@
+{
+  "method": "Local TripoSR CPU reconstruction, MIT, scikit-image marching cubes",
+  "sourceImage": "../images/character.png",
+  "sourceSha256": "fceb9860e461290e1121d70d5fe6ae980bd74c179c6c70504a7d27c2d8482f75",
+  "codeCommit": "107cefdc244c39106fa830359024f6a2f1c78871",
+  "weights": {
+    "repository": "stabilityai/TripoSR",
+    "revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+    "sha256": "429e2c6b22a0923967459de24d67f05962b235f79cde6b032aa7ed2ffcd970ee",
+    "bytes": 1677246742,
+    "source": "Official Hugging Face LFS metadata"
+  },
+  "resolution": 192,
+  "paidCalls": 0,
+  "imageUploaded": false,
+  "candidateOnly": true,
+  "runtimeExported": false,
+  "meshSha256": "6d1ed5dc0dba7da06a9e8babf2c7d6c5f06e8e683db1a00fd6ef5992a786bf0b",
+  "vertices": 11524,
+  "triangles": 23044,
+  "limitations": [
+    "Single image cannot establish unseen facial/profile geometry.",
+    "Raw candidate requires likeness and topology review in Blender before acceptance."
+  ]
+}

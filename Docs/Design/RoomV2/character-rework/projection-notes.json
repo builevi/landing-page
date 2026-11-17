@@ -1,0 +1,12 @@
+{
+  "method": "Front-view reference texture projection onto repaired full 3D mesh, reconstructed vertex colors on unseen surfaces",
+  "originalImageUnchanged": true,
+  "paidCalls": 0,
+  "approved": false,
+  "runtimeExported": false,
+  "limitations": [
+    "Projection alone does not establish unseen facial anatomy or profile likeness.",
+    "Face silhouette and seams still require manual sculpting before final acceptance.",
+    "Appearance at the source view is preserved using image texture; glasses are not yet separate rigged geometry."
+  ]
+}

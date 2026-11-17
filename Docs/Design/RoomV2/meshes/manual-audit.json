@@ -1,0 +1,52 @@
+{
+  "roomId": "truong-alo-bedroom-v2",
+  "generator": "Manual Blender authored topology; no API calls",
+  "assets": {
+    "teacher-standing": {
+      "path": "meshes/teacher-standing.blend",
+      "sha256": "49a7e9cce1f05fbb41779a5365b5466beec81417f1326dc04f875997e9478a12",
+      "evaluatedTriangles": 25740
+    },
+    "teacher-seated": {
+      "path": "meshes/teacher-seated.blend",
+      "sha256": "85aea02fd13043e829cf79ec011a956bda71d22fd2a17aecb6eef3f99d68bd34",
+      "evaluatedTriangles": 24844
+    },
+    "vanity": {
+      "path": "meshes/vanity.blend",
+      "sha256": "139401d1747564266f3275f84a26838c102b89c90af219250785f25ca3d237db",
+      "evaluatedTriangles": 3680
+    },
+    "chair": {
+      "path": "meshes/chair.blend",
+      "sha256": "9d6cd882ee468fd7c476a342bc5a7b7e0a91e62f20a83bb3e1c93c9021315471",
+      "evaluatedTriangles": 2104
+    },
+    "bed": {
+      "path": "meshes/bed.blend",
+      "sha256": "75e275215e7fe398e68faa1624ba82912996f4bf2676cf0e30c46da67a66fcae",
+      "evaluatedTriangles": 11316
+    }
+  },
+  "paidCreditsConsumed": 0,
+  "runtimeExported": false,
+  "roomTrianglesExcludingStandingReference": 68984,
+  "reviewRenders": {
+    "corners": [
+      "renders/corner-1.png",
+      "renders/corner-2.png",
+      "renders/corner-3.png",
+      "renders/corner-4.png"
+    ],
+    "ceiling": [
+      "renders/center-up.png",
+      "renders/ceiling-oblique-a.png",
+      "renders/ceiling-oblique-b.png"
+    ]
+  },
+  "notes": [
+    "Native Blender source only; no Unity import or GLB export before Form approval.",
+    "Standing reference and seated sculpt share face construction; no automatic rig or animation claimed.",
+    "Front wall and ceiling hidden only in main cinematic render; retained for QA views."
+  ]
+}

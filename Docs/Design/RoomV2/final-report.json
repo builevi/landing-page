@@ -1,0 +1,72 @@
+{
+  "schema": "game-room.room-final-report.v1",
+  "roomId": "truong-alo-bedroom-v2",
+  "gates": {
+    "function": true,
+    "form": false,
+    "runtime": false
+  },
+  "formChecks": {
+    "floorPlanParity": false,
+    "primaryArrival": false,
+    "symmetry": false,
+    "shell": false,
+    "manifold": false,
+    "booleans": false,
+    "collisions": false,
+    "support": false,
+    "attachmentOrientation": false,
+    "ceilingAttachmentOrientation": false,
+    "seatingOrientation": false,
+    "focalDistribution": false,
+    "heroClearance": false,
+    "colonnades": false,
+    "screenClearance": false,
+    "scale": false,
+    "camera": false,
+    "ceilingCoverage": false,
+    "environmentCoverage": false,
+    "provenance": false
+  },
+  "reviewRenders": {
+    "corners": [],
+    "ceiling": [],
+    "environment": {}
+  },
+  "runtimeChecks": {
+    "vlow": false,
+    "textureTiers": false,
+    "lightmap": false,
+    "lightingManifest": false,
+    "performance": false,
+    "browserCapture": "",
+    "errors": []
+  },
+  "postmortem": {
+    "observations": [
+      "Previous scene showed primitive forms instead of designed objects.",
+      "User provided facial photo and approximately 80 kg stocky body with modest abdomen; prior slim ref superseded.",
+      "Owner explicitly states that the manual character deviates from the approved reference."
+    ],
+    "corrections": [
+      "Detailed isolated character, vanity, bed and chair references prepared.",
+      "Mirror moved left to preserve face visibility."
+    ],
+    "remainingRisks": [
+      "Current manual character rejected by owner for likeness and simplification; replacement required before Form approval",
+      "No runtime export or gameplay authorized yet"
+    ]
+  },
+  "proposedLessons": [],
+  "userOverrides": [
+    "Zero-cost manual Blender meshes instead of paid Meshy; no charges or third-party submissions"
+  ],
+  "characterRework": {
+    "status": "not-accepted",
+    "referenceRemainsApproved": true,
+    "paidServiceCost": 0,
+    "runtimeExported": false,
+    "evidence": "character-rework/STATUS.md",
+    "remainingLimitation": "Current procedural/local reconstruction approaches have not reproduced the approved facial likeness and quality."
+  }
+}

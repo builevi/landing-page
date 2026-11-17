@@ -1,0 +1,154 @@
+{
+  "schema": "truong-alo.manual-geometry-audit.v1",
+  "readOnlySource": true,
+  "checks": {
+    "majorAssetFloorContacts": true,
+    "shellPartsManifold": true,
+    "scheduledAperturesOpen": true,
+    "mirrorDoesNotCoverFace": true,
+    "independentMajorPropsDoNotIntersect": true,
+    "ceilingAssemblyTouchesSupport": true
+  },
+  "floorContacts": {
+    "Teacher \u00b7 seated room sculpt": {
+      "bounds": [
+        [
+          -0.8366548418998718,
+          -0.6553329229354858,
+          0.009999999776482582
+        ],
+        [
+          0.13665485382080078,
+          0.164000004529953,
+          1.4874598979949951
+        ]
+      ],
+      "minZRelativeToFloorboardMeters": -0.001,
+      "withinFiveMillimeterInset": true
+    },
+    "Vanity \u00b7 rounded oak and offset mirror": {
+      "bounds": [
+        [
+          -1.4749999046325684,
+          -1.032202959060669,
+          0.009999999776482582
+        ],
+        [
+          0.17500001192092896,
+          -0.3999999761581421,
+          1.5783922672271729
+        ]
+      ],
+      "minZRelativeToFloorboardMeters": -0.001,
+      "withinFiveMillimeterInset": true
+    },
+    "Chair \u00b7 upholstered sage oak": {
+      "bounds": [
+        [
+          -0.625,
+          -0.2750000059604645,
+          0.008432934060692787
+        ],
+        [
+          -0.07499998807907104,
+          0.31690457463264465,
+          0.875539243221283
+        ]
+      ],
+      "minZRelativeToFloorboardMeters": -0.002567,
+      "withinFiveMillimeterInset": true
+    },
+    "Bed \u00b7 separate frame mattress and sewn bedding": {
+      "bounds": [
+        [
+          1.1080000400543213,
+          0.125,
+          0.009999999776482582
+        ],
+        [
+          2.7920000553131104,
+          2.2100000381469727,
+          1.2019999027252197
+        ]
+      ],
+      "minZRelativeToFloorboardMeters": -0.001,
+      "withinFiveMillimeterInset": true
+    }
+  },
+  "limitations": [
+    "BVH covers independent major props; intentional body/clothing, hand/table, chair/body and joinery contacts are not treated as collisions.",
+    "No runtime, lightmap or browser performance claim; these are native Blender assets.",
+    "Facial likeness is an initial authored stylization requiring owner review.",
+    "Main camera framing refined to 33.5 degrees vertical during Form; viewport and approved object layout preserved."
+  ],
+  "shellMeshes": {
+    "Shell floor": {
+      "nonManifoldEdges": 0
+    },
+    "Shell back": {
+      "nonManifoldEdges": 0
+    },
+    "Shell left": {
+      "nonManifoldEdges": 0
+    },
+    "Shell right": {
+      "nonManifoldEdges": 0
+    },
+    "Shell front": {
+      "nonManifoldEdges": 0
+    },
+    "Shell ceiling": {
+      "nonManifoldEdges": 0
+    }
+  },
+  "openingRays": {
+    "bedroom-door": {
+      "centerRayPassesThroughSubstrate": true,
+      "kind": "door",
+      "nominalWidthMeters": 0.9,
+      "nominalHeightMeters": 2.1
+    },
+    "night-window": {
+      "centerRayPassesThroughSubstrate": true,
+      "kind": "window",
+      "nominalWidthMeters": 1.4,
+      "nominalHeightMeters": 1.35
+    }
+  },
+  "screenSpace": {
+    "heroHead": [
+      0.4059116542339325,
+      0.4678967595100403,
+      0.4557805359363556,
+      0.5701002478599548
+    ],
+    "mirror": [
+      0.23139649629592896,
+      0.3678610920906067,
+      0.31621861457824707,
+      0.5827233195304871
+    ],
+    "horizontalGapPixels": 143.51
+  },
+  "independentPropBVH": {
+    "Vanity \u00b7 / Bed \u00b7": {
+      "triangleIntersections": 0
+    },
+    "Chair \u00b7 / Bed \u00b7": {
+      "triangleIntersections": 0
+    },
+    "Teacher \u00b7 seated / Bed \u00b7": {
+      "triangleIntersections": 0
+    }
+  },
+  "ceilingMount": {
+    "topWorldZ": 3.0,
+    "undersideWorldZ": 3,
+    "gapMeters": 0.0
+  },
+  "costEvidence": {
+    "declaredBudgetVND": 0,
+    "recordedGenerationAttempts": 0,
+    "authoringMethod": "Local Blender Python; no external service in builder"
+  }
+}

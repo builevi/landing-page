@@ -1,0 +1,15 @@
+{
+  "baseValidatorExitCode": 1,
+  "baseValidatorFailures": [
+    "FAIL: props.json: positive creditsPerTexturedTask is required",
+    "FAIL: props.json: hardCreditCeiling must be positive and no greater than the room credit budget"
+  ],
+  "explicitUserOverride": "Zero-cost manual Blender authoring replaces paid Meshy-only route",
+  "waivedRequirements": [
+    "FAIL: props.json: positive creditsPerTexturedTask is required",
+    "FAIL: props.json: hardCreditCeiling must be positive and no greater than the room credit budget"
+  ],
+  "remainingFailures": [],
+  "manualFunctionContractPassed": true,
+  "scope": "Function only; Form/Runtime approvals are not inferred"
+}

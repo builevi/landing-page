@@ -1,0 +1,18 @@
+# Local caches and generated Python files
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.part
+
+# Blender automatic backups; keep the actual .blend authoring sources
+*.blend[1-9]
+*.blend[1-9][0-9]
+
+# Local reconstruction cache, not game source
+Docs/**/scene-code.pt
+
+# Local credentials and machine-specific environment settings
+.env
+.env.*
+!.env.example

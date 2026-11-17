@@ -1,0 +1,150 @@
+{
+  "schema": "game-room.prop-manifest.v1",
+  "roomId": "truong-alo-bedroom-v2",
+  "generation": {
+    "provider": "meshy",
+    "apiModel": "meshy-5",
+    "pricingSource": "https://docs.meshy.ai/en/api/pricing",
+    "pricingVerifiedAt": "2026-11-16T03:38:47.157239+00:00",
+    "creditsPerTexturedTask": null,
+    "hardCreditCeiling": 0,
+    "maxChargedAttemptsPerAsset": 2,
+    "notes": "Official current pricing checked; meshy-5 is not listed, so its rate is unverified. No charge or API request permitted. MESHY_API_KEY not configured. Manual Blender alternative requires explicit user authorization."
+  },
+  "assets": [
+    {
+      "id": "teacher",
+      "function": "Skincare hero with user-directed likeness and body shape",
+      "description": "Coherent oak, cream, sage and brass stylized family; defined contours, supports and material separation",
+      "class": "hero",
+      "dimensionsMeters": [
+        0.64,
+        0.42,
+        1.73
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "negative-y",
+      "targetPolycount": 22000,
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Missing back or supports",
+        "Fused parts or materially wrong silhouette",
+        "Wrong scale or orientation",
+        "Loses black glasses, short side part, full cheeks or modest abdomen",
+        "Overweight caricature or slim athletic anatomy"
+      ],
+      "image": {
+        "source": "images/character.png",
+        "generator": "OpenAI image_gen",
+        "prompt": "Use the man in the supplied reference photo as the facial likeness reference for ONE isolated full-body 3D game character design. Preserve recognizable face structure: mature Vietnamese adult man, moderately full rounded cheeks, medium broad forehead, short neatly side-parted dark hair cropped close at sides, strong rectangular black eyeglasses with clear lenses, calm friendly subtle closed-mouth smile, natural nose and jaw. Do not identify the person, do not copy the poster layout or its text. Change his clothing to a warm ivory terry bathrobe with realistic shawl collar, rolled sleeves, tied belt, sage house slippers for a humorous nighttime skincare game. Physique per user specification: approximately 80 kg at average adult male height, stocky but not obese, moderately broad shoulders, fuller upper arms and chest, a modest slightly projecting beer belly visible in the robe's profile and waist, normal proportional legs. Not slim or muscular, not an exaggerated giant belly, not chibi, not a child. Refined stylized 3D animated-feature game model with clear sculpted facial planes and facial likeness, restrained skin detail, believable robe folds and seams, sophisticated anatomy rather than primitive balls. Full body including slippers uncropped, standing relaxed neutral A-pose, hands open naturally slightly away from torso with five clear fingers, single three-quarter front view with face mostly toward viewer. Plain warm light gray studio background, soft even diffuse lighting, whole silhouette and construction visible. No suit, no blue jacket, no gold earring, no long floppy hairstyle, no glam makeup, no props, no room, no furniture, no poster, no typography, no logo, no watermark. This is a modeling reference for review, not yet a 3D mesh.",
+        "approved": true,
+        "approvedBy": "project owner",
+        "approvedAt": "2026-11-16T03:47:00.511748+00:00"
+      },
+      "attempts": [],
+      "acceptedMesh": null,
+      "manualMeshReview": {
+        "status": "rejected",
+        "referenceRemainsApproved": true,
+        "reason": "Insufficient likeness; local reconstruction and reference projection also fail side-view/form checks",
+        "runtimeExportPermitted": false
+      }
+    },
+    {
+      "id": "vanity",
+      "function": "Workstation with mirror offset away from hero face",
+      "description": "Coherent oak, cream, sage and brass stylized family; defined contours, supports and material separation",
+      "class": "hero",
+      "dimensionsMeters": [
+        1.65,
+        0.6,
+        1.65
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "negative-y",
+      "targetPolycount": 8000,
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Missing back or supports",
+        "Fused parts or materially wrong silhouette",
+        "Wrong scale or orientation"
+      ],
+      "image": {
+        "source": "images/vanity.png",
+        "generator": "OpenAI image_gen",
+        "prompt": "Revise this isolated vanity furniture reference for a game where the character's face must stay unobstructed. Preserve the oak desk, cream drawers, sculpted taper legs, brass details, neutral studio background and entire uncropped furniture. Make the oval mirror significantly smaller, about 0.48 m wide and 0.68 m tall, and mount it over the FAR LEFT THIRD of the tabletop, using two close brass supports that stand on the tabletop. The entire right two thirds must remain open with no mirror above them, allowing a teacher seated behind the desk at center-right to face the camera with unobstructed face and body. Mirror oval should be vertical and face front. Keep realistic stable construction and no disconnected parts. Mirror is not centered on desk. Show all four feet, entire mirror and tabletop, maintain single clean 3/4 isolated furniture photo, no people, no chair, no other props, no text no logo.",
+        "approved": true,
+        "approvedBy": "project owner",
+        "approvedAt": "2026-11-16T03:47:00.511748+00:00"
+      },
+      "attempts": [],
+      "acceptedMesh": null
+    },
+    {
+      "id": "bed",
+      "function": "Establish private bedroom, subordinate background mass",
+      "description": "Coherent oak, cream, sage and brass stylized family; defined contours, supports and material separation",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        2.05,
+        1.15
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "negative-y",
+      "targetPolycount": 10000,
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Missing back or supports",
+        "Fused parts or materially wrong silhouette",
+        "Wrong scale or orientation"
+      ],
+      "image": {
+        "source": "images/bed.png",
+        "generator": "OpenAI image_gen",
+        "prompt": "Single isolated premium stylized 3D game furniture asset, full uncropped three-quarter view of a compact warm oak upholstered bed. Queen-sized bed about 1.6 m wide by 2.05 m long, low bed frame with properly shaped rounded wooden rails and four short tapered feet visible under frame, gently arched padded headboard in muted terracotta dusty tan fabric, visible frame rim and upholstery seam, ivory mattress seated inside frame. Two soft cream pillows with realistic sewn edges and a folded sage green duvet with simple believable broad fabric folds, ivory turned-back sheet edge at the head. Restrained thin copper piping, rounded bevels and elegant proportions, warm oak grain, consistent art direction for a cozy teacher's bedroom, sophisticated cartoon 3D with clear material separation and construction. No human, no lamp, no nightstand, no additional furniture, no room, no text or logos or watermark. Plain light gray studio background, even soft light, clear contact shadows, no dramatic perspective, whole bed and all supports visible, no floating pieces, not a dome or block made out of basic primitives. The headboard should be a recognizably upholstered furniture panel not a hemisphere.",
+        "approved": true,
+        "approvedBy": "project owner",
+        "approvedAt": "2026-11-16T03:47:00.511748+00:00"
+      },
+      "attempts": [],
+      "acceptedMesh": null
+    },
+    {
+      "id": "chair",
+      "function": "Support seated adult at 0.46 m seat height",
+      "description": "Coherent oak, cream, sage and brass stylized family; defined contours, supports and material separation",
+      "class": "reusable",
+      "dimensionsMeters": [
+        0.55,
+        0.58,
+        0.86
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "negative-y",
+      "targetPolycount": 4500,
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Missing back or supports",
+        "Fused parts or materially wrong silhouette",
+        "Wrong scale or orientation"
+      ],
+      "image": {
+        "source": "images/chair.png",
+        "generator": "OpenAI image_gen",
+        "prompt": "ONE isolated mesh-ready furniture reference, a refined compact upholstered vanity chair for a cozy premium stylized 3D teacher bedroom game. Full single three-quarter front view, complete uncropped silhouette with all four tapered oak legs reaching the studio floor, clearly separated and structurally joined below seat. Low curved wraparound backrest with rounded rectangular back silhouette, sage green woven fabric seat and back with subtle piping and seams, warm oak outer back frame, small cream inset panel and understated brass foot tips. Adult human scale, seat 0.46 m high, 0.55 m wide, 0.58 m deep, overall back height 0.86 m. Comfortable practical vanity chair, no armrests so it slides beneath a desk, visibly functional furniture not a ball or stacked primitive shapes. Restrained soft stylized geometry, bevelled joints, soft even studio lighting, neutral light gray background, realistic contact shadow, no text, no logos, no watermark, no room, no desk, no people, no extra props, no floating parts. Clear readable depth, show supports and rear construction in the 3/4 perspective.",
+        "approved": true,
+        "approvedBy": "project owner",
+        "approvedAt": "2026-11-16T03:47:00.511748+00:00"
+      },
+      "attempts": [],
+      "acceptedMesh": null
+    }
+  ],
+  "executionPolicy": {
+    "provider": "manual-blender",
+    "paidGenerationAllowed": false,
+    "source": "User explicitly prohibits costs, approves reference images and layout",
+    "supersedes": "Meshy-only asset generation requirements; retain geometry and review gates"
+  }
+}

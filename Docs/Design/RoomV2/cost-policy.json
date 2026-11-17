@@ -1,0 +1,20 @@
+{
+  "schema": "truong-alo.cost-policy.v1",
+  "budget": 0,
+  "currency": "VND",
+  "source": "Explicit user instruction: coursework project; incur no costs",
+  "allowed": [
+    "Manual local Blender modeling",
+    "Existing Unity Personal installation, subject to its eligibility terms",
+    "Existing free tools and appropriately licensed free assets"
+  ],
+  "forbidden": [
+    "Paid Meshy submissions",
+    "Paid image generation or credit consumption",
+    "Asset purchases",
+    "Paid hosting or cloud build",
+    "Paid subscriptions or upgrades"
+  ],
+  "meshWorkflow": "Manual Blender authoring; paid Meshy path excluded by user instruction",
+  "approvalScope": "Cost instruction does not approve pending visual references or layout; stage 2 remains blocked by owner review"
+}

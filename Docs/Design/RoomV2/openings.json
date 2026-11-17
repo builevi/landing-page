@@ -1,0 +1,50 @@
+{
+  "schema": "game-room.opening-schedule.v1",
+  "roomId": "truong-alo-bedroom-v2",
+  "primaryArrival": {
+    "openingId": "bedroom-door",
+    "exception": "Domestic 0.9 m door for private stationary bedroom set, not a public 2.4 m entry."
+  },
+  "openings": [
+    {
+      "id": "bedroom-door",
+      "kind": "door",
+      "wall": "left",
+      "center": [
+        -3.4,
+        -1.2,
+        1.05
+      ],
+      "widthMeters": 0.9,
+      "heightMeters": 2.1,
+      "sillMeters": 0,
+      "thresholdMeters": 0,
+      "depthMeters": 0.18,
+      "destination": "Backed hall with 1.2 m apron",
+      "mask": "masks/door.png",
+      "cutter": "masks/door-cutter.json",
+      "approved": true,
+      "approvalScope": "Approved room layout includes proposed domestic doorway and window; final measurements still require Form QA"
+    },
+    {
+      "id": "night-window",
+      "kind": "window",
+      "wall": "back",
+      "center": [
+        -2.15,
+        2.4,
+        1.8
+      ],
+      "widthMeters": 1.4,
+      "heightMeters": 1.35,
+      "sillMeters": 1.125,
+      "thresholdMeters": 0,
+      "depthMeters": 0.18,
+      "destination": "Procedural night skyline backing 2 m beyond wall",
+      "mask": "masks/window.png",
+      "cutter": "masks/window-cutter.json",
+      "approved": true,
+      "approvalScope": "Approved room layout includes proposed domestic doorway and window; final measurements still require Form QA"
+    }
+  ]
+}

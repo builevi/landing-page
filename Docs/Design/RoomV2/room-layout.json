@@ -1,0 +1,237 @@
+{
+  "schema": "game-room.layout.v1",
+  "roomId": "truong-alo-bedroom-v2",
+  "units": "meters",
+  "surfaces": [
+    {
+      "id": "floor",
+      "location": [
+        0,
+        0,
+        -0.08
+      ],
+      "dimensions": [
+        6.8,
+        4.8,
+        0.16
+      ]
+    },
+    {
+      "id": "back",
+      "location": [
+        0,
+        2.4,
+        1.5
+      ],
+      "dimensions": [
+        6.8,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "left",
+      "location": [
+        -3.4,
+        0,
+        1.5
+      ],
+      "dimensions": [
+        0.18,
+        4.8,
+        3
+      ]
+    },
+    {
+      "id": "right",
+      "location": [
+        3.4,
+        0,
+        1.5
+      ],
+      "dimensions": [
+        0.18,
+        4.8,
+        3
+      ]
+    },
+    {
+      "id": "front",
+      "location": [
+        0,
+        -2.4,
+        1.5
+      ],
+      "dimensions": [
+        6.8,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "ceiling",
+      "location": [
+        0,
+        0,
+        3.08
+      ],
+      "dimensions": [
+        6.8,
+        4.8,
+        0.16
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "hero",
+      "assetId": "teacher",
+      "location": [
+        -0.35,
+        -0.05,
+        0.01
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "desk",
+      "assetId": "vanity",
+      "location": [
+        -0.65,
+        -0.7,
+        0.01
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "bed",
+      "assetId": "bed",
+      "location": [
+        1.95,
+        1.15,
+        0.01
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "chair",
+      "assetId": "chair",
+      "location": [
+        -0.35,
+        0.0,
+        0.01
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "productionCamera": {
+    "viewport": [
+      1600,
+      900
+    ],
+    "location": [
+      0.05,
+      -5.4,
+      2.05
+    ],
+    "target": [
+      0.05,
+      0.2,
+      1.2
+    ],
+    "verticalFovDegrees": 33.5,
+    "refinementNotes": "Adjusted while inspecting actual sculpt; proposed framing awaits owner Form approval."
+  },
+  "visibilityExceptions": [
+    "Front wall retained for shell QA, hidden only from external cinematic production camera. Ceiling retained in production to eliminate the world-background gap."
+  ],
+  "proceduralDressing": [
+    {
+      "id": "plant",
+      "location": [
+        -2.8,
+        1.4,
+        0
+      ]
+    },
+    {
+      "id": "nightstand",
+      "location": [
+        2.95,
+        1.85,
+        0
+      ]
+    },
+    {
+      "id": "lamp",
+      "location": [
+        2.95,
+        1.85,
+        0.55
+      ]
+    },
+    {
+      "id": "rug",
+      "location": [
+        -0.6,
+        -0.3,
+        0.005
+      ]
+    },
+    {
+      "id": "clock",
+      "location": [
+        0.45,
+        2.28,
+        2.15
+      ]
+    }
+  ],
+  "servicePath": {
+    "widthMeters": 0.8,
+    "centerline": [
+      [
+        -3.4,
+        -1.2
+      ],
+      [
+        -2.1,
+        -1.2
+      ],
+      [
+        -2.1,
+        0.7
+      ],
+      [
+        -1.05,
+        0.7
+      ]
+    ],
+    "purpose": "Non-player service access, not gameplay navigation"
+  },
+  "ceilingFixture": {
+    "center": [
+      0,
+      1.7,
+      2.92
+    ],
+    "mountUndersideZ": 3,
+    "reason": "Whole fixture framed and attached to ceiling"
+  }
+}

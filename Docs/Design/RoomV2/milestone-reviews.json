@@ -1,0 +1,43 @@
+{
+  "schema": "game-room.milestone-reviews.v1",
+  "roomId": "truong-alo-bedroom-v2",
+  "function": {
+    "status": "approved",
+    "approvedBy": "project owner",
+    "approvedAt": "2026-11-16T03:47:00.511748+00:00",
+    "evidence": [
+      "plans/lower-room.png",
+      "plans/reflected-ceiling.png",
+      "plans/back-elevation.png",
+      "images/character.png",
+      "images/vanity.png",
+      "images/bed.png",
+      "images/chair.png",
+      "masks/opening-contact-sheet.png"
+    ],
+    "strangestElement": "The mirror must remain visibly supported at the left side without blocking the face; reference revised accordingly.",
+    "notes": "Owner approved reference image set and explicitly approved room arrangement. Zero-cost manual Blender authoring overrides paid Meshy path. Form and Runtime remain pending."
+  },
+  "form": {
+    "status": "rejected",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [
+      "renders/production.png",
+      "renders/face-closeup.png",
+      "renders/standing-character.png",
+      "meshes/bedroom-v2.blend",
+      "meshes/geometry-audit.json"
+    ],
+    "strangestElement": "The manual stylized face is not a photoreal face reconstruction; owner must judge likeness. Mirror is offset and physically supported.",
+    "notes": "Owner rejection remains unresolved. Manual character and subsequent free local reconstruction/projection experiments do not meet approved reference quality, especially at side views. No request for approval of these failed variants. No runtime export."
+  },
+  "runtime": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [],
+    "strangestElement": "",
+    "notes": ""
+  }
+}
